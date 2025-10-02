@@ -5,6 +5,7 @@ import { Main } from './components/Main'
 import { Typography } from './components/Typography'
 
 import Card from './components/Card'
+import { DailyBudget } from './components/DailyBuget'
 
 function App() {
 
@@ -29,7 +30,7 @@ function App() {
               Orçamento diário disponivel:
             </Card.Header>
             <Card.body>
-              R$ 1.500,00
+              <DailyBudget value={1500} />
             </Card.body>
           </Card>
         </section>
